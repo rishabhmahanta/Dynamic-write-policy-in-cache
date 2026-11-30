@@ -1,0 +1,74 @@
+
+
+
+
+configs/benchmarks/MiBench_ARM/automotive/bitcount/bitcnts
+No. of checkpoints taken: 180
+Average no. of dirty blocks in a backup: 4.777777777777778
+Total dirty Blocks backed up through the whole simulation: 860.0
+CPI: 1.099545694943555
+-----------------------------------------------------------------
+
+
+configs/benchmarks/MiBench_ARM/automotive/basicmath/basicmath_large
+No. of checkpoints taken: 3956
+Average no. of dirty blocks in a backup: 0.3420121334681496
+Total dirty Blocks backed up through the whole simulation: 1353.0
+CPI: 4.9855642773070725
+-----------------------------------------------------------------
+
+configs/benchmarks/MiBench_ARM/automotive/qsort/qsort_large
+No. of checkpoints taken: 457
+Average no. of dirty blocks in a backup: 0.31291028446389496
+Total dirty Blocks backed up through the whole simulation: 143.0
+CPI: 3.7507099048162695
+-----------------------------------------------------------------
+
+configs/benchmarks/MiBench_ARM/automotive/susan/susan
+No. of checkpoints taken: 86
+Average no. of dirty blocks in a backup: 0.5465116279069767
+Total dirty Blocks backed up through the whole simulation: 47.0
+CPI: 1.3507002679144615
+-----------------------------------------------------------------
+
+configs/benchmarks/MiBench_ARM/security/sha/sha
+No. of checkpoints taken: 36
+Average no. of dirty blocks in a backup: 0.05555555555555555
+Total dirty Blocks backed up through the whole simulation: 2.0
+CPI: 1.3871594886260212
+-----------------------------------------------------------------
+
+configs/benchmarks/MiBench_ARM/telecomm/FFT/fft
+No. of checkpoints taken: 876
+Average no. of dirty blocks in a backup: 0.3447488584474886
+Total dirty Blocks backed up through the whole simulation: 302.0
+CPI: 2.712960720501852
+-----------------------------------------------------------------
+
+configs/benchmarks/MiBench_ARM/telecomm/CRC32/crc
+No. of checkpoints taken: 919
+Average no. of dirty blocks in a backup: 0.2676822633297062
+Total dirty Blocks backed up through the whole simulation: 246.0
+CPI: 1.4537713063338298
+-----------------------------------------------------------------
+
+configs/benchmarks/MiBench_ARM/office/stringsearch/search_large
+No. of checkpoints taken: 3
+Average no. of dirty blocks in a backup: 0.3333333333333333
+Total dirty Blocks backed up through the whole simulation: 1.0
+CPI: 3.0996521388242497
+-----------------------------------------------------------------
+
+configs/benchmarks/MiBench_ARM/network/dijkstra/dijkstra_large
+No. of checkpoints taken: 200
+Average no. of dirty blocks in a backup: 0.395
+Total dirty Blocks backed up through the whole simulation: 79.0
+CPI: 4.193272482964154
+-----------------------------------------------------------------
+
+configs/benchmarks/MiBench_ARM/automotive/bitcount/bitcnts
+No. of checkpoints taken: 180
+Average no. of dirty blocks in a backup: 4.788888888888889
+Total dirty Blocks backed up through the whole simulation: 862.0
+CPI: 1.0995484426569095
+-----------------------------------------------------------------

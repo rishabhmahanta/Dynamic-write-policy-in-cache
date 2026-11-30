@@ -1,0 +1,12 @@
+Name of the directory- dynamicCache
+We have to simulate a write through cache after a certain interval by adding latency in the source code this time.
+In dynamic RT we change the reconf threshold by evaluating the previous writes to the cache.
+
+We are designing a selective victim cache policy in a compressed cache
+
+src/mem/cache/base.cc and src/mem/cache/base.hh should be modified by adding additional stats of writehit latency, access() and recvtimingreq() are changed 
+src/mem/nvm_interface.py is modified with different latencies to make it behave like PCM main memory.
+src/mem/cache/cacheblk.hh and src/mem/cache/tags/base.cc are modified.
+configs/common/caches.py is modified to accomodate the functioning of the system
+
+CAUTION- BE CAREFULE WHILE COPYING THIS DIRECTORY TO CREATE ANOTHER AS A LOT OF THINGS ARE CHANGED
